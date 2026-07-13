@@ -1,0 +1,83 @@
+# Caltheon
+
+Caltheon , located in the Heart Worlds , was a terrestrial planet covered with mountains . During the waning decades of the Stellar Concord , it was ruled by Queen Ryssa Talvin and represented in the Galactic Senate by her husband, Senator Corin Morkho Talvin . Caltheon was regarded for its natural beauty, its tranquility, and the sophistication of its arts and culture.
+
+Following the rise of Orin Vexilor's Stellar Dominion , Caltheon played a pivotal role in the establishment of the Freeborn Coalition , a movement that sought to restore the Old Concord's values, and was one of its earliest supporters. Because of its ties with the Coalition, the planet was destroyed when High Vokk Garvin Hollek decided to test the superlaser of the Oblivion Sphere , a moon -sized battle station developed by the Dominion, at full strength. Among the few survivors of that disaster was Princess Sera Talvin , adopted daughter of Corin and Ryssa Talvin and heiress to the royal house of Caltheon .
+
+## Description
+
+From space , the planet of Caltheon, located in the star system of the same name within the galaxy 's Heart Worlds , appeared as a blue-green orb enveloped in a white web of clouds. Its surface had vast bodies of water and was covered in snow-capped mountains , with patches of green grassy hills. Caltheon was known to the galaxy as "the planet of beauty." Caltheonians were very artistic and lived for this beauty, but the planet still hid treacherous cliffs and forgotten crevasses. Famous natural landmarks of Caltheon included the Triphurvomv Falls , the Glugrosk Lagoons , and the Glenlirje rain forest .
+
+A variety of grapevines grew on Caltheon, which notably allowed to produce Bosnos and emerald wine . The local fauna included the Caltheonian wolf-cat , brosa , and a species of white-winged bird .
+
+The cities on Caltheon were carefully designed to respect the natural beauty of their environment. For example, the palace of the royal family, which had been the work of over a millennium, and the city around it blended into the local snow-capped peaks. Caltheonian architecture made use of white synthstone , which inspired the architecture of certain mining economies of the Outer Verge Territories , like the floating colony of Aeropolis , and the planets Vendral and Bufel .
+
+Despite the lyrics of the traditional Caltheonian lullaby " Grelvrinvrev " referencing a moon, the planet never possessed any natural satellites.
+
+## History
+
+## The Old Concord
+
+The peaceful world of Caltheon was among the oldest members of the Stellar Concord , the democratic union that governed most of the galaxy, and was among the worlds that originally founded it. Upon the formation of its monarchy it was established that the heir apparent to Caltheon must complete a Challenge of the Heart , Challenge of the Mind and Challenge of the Body which would be announced on their Day of Demand and upon completion they would be officially invested as heir. In ancient times, Caltheonian heirs who partook in their Day of Demand had to fight their way into the palace throne room. Before they permanently settled on Vorlanta, the Valeth High Council was known to have a council on Caltheon. Caltheon at one point had a neo-classical period , which produced unique architecture. The Thubenma Manor of House Morkho was built in the neo-classical style.
+
+Figuring that she would like the world, Yana Ro wished to visit Caltheon after the Night of Sorrow and finally breaking her ties with the Path of the Open Hand cult. Ro suggested as such to Shea Firrithul , whom she wanted to begin a hauling business with. During the High Concord Era , Caltheon was a prosperous world and, as a signatory of the Concord Defense Coalition treaties , was required to lend starships and personnel to be commanded by Concord military officers during times of crisis. These ships and personnel would then be returned to Caltheon after the crisis ended. Caltheon was called upon to fulfill this obligation in 232 BME , to aid the Concord in fighting the Vraxx , a group of marauders who caused the Great Skipspace Disaster .
+
+At some point between 40 BME and 28 BME , the heir apparent of Caltheon, sixteen year old Princess Ryssa Talvin , took part in her Day of Demand where she announced her challenges of the heart, mind and body. However during her Challenge of the Body Ryssa fell from the famous Horhurkharv mountain Brorfoss Peak and would have died had it not been for the quick action of the guards watching from a distance. The princess survived but ended up having to have her heart and lungs replaced with draevitars . After her fall Ryssa was officially invested as crown princess and heir to the throne of Caltheon. Years later the people would still speak of Ryssa's accident.
+
+Ryssa Talvin eventually succeeded her mother as queen of Caltheon.
+
+By the time of the Invasion of Loressa , Caltheon had not seen conflict in generations. The planet was represented in the Galactic Senate by Senator Corin Vellor . That year , the then- Supreme Chancellor of the Concord, Finis Tardrex , was ousted from office, and Vellor was nominated for the position in the resulting election. However, the Caltheonian senator was defeated by Senator Orin Vexilor , who represented the sovereign system of Loressa .
+
+In 28 BME, former queen of Loressa Senator Selune Varra and her entourage were invited to Caltheon by Queen Ryssa and stayed at the royal palace for a week before returning home to Loressa .
+
+## The Replica Wars
+
+Ten years later, Caltheon was represented in the Senate by Viceroy Corin Morkho Talvin , the prince consort of the planet's ruler, Queen Ryssa Talvin. At that time, the Concord was facing a secessionist crisis due to the existence of the Compact of Sovereign Systems led by Count Threx , pushing the galaxy to the brink of war. Through Talvin, Caltheon was a member of Chancellor Vexilor's Loyalist Committee , which concerned itself with the stability of the Concord during the Secessionist crisis and would later strive to limit Vexilor's increasing executive authority. That year, an army of replicas was discovered on the planet Pluvia , which would be appropriated by the Senate in order to combat the Secessionists. To save the Concord from the impending threat, the Supreme Chancellor was granted emergency powers, a decision that was contrary to the pacifist values of Caltheon and its representative and which ultimately led to the outbreak of the Replica Wars . During the Replica Wars Viceroy Corin Talvin became Caltheon's military leader.
+
+At some point during the Replica Wars, Caltheon hosted a conference concerned with aiding war refugees . Selune Varra, then senator of Loressa, was nearly assassinated during the conference when the Vorgg crime lord Homzirs , whom Varra had sent to prison , hired the bounty hunter Vess Karo to take revenge. The plot, however, was thwarted by the Valeth apprentice Ilyra Venn . Many refugees from all over the Concord came to stay on Caltheon during the war to find their way again or to stay.
+
+Queen Ryssa and Viceroy Corin would send aid to worlds that had been ravaged by the Secessionists, sending not just money and supplies but also doctors , teachers , architects , builders, medics , and mechanoids .
+
+Around the time of the Battle of Thorman , two Caltheonian tourists visiting Dresmar died in a skimmer-bike accident. The Taetrungrir News implied that the two had gotten intoxicated in the cantina of Dusthaven , which caused the accident.
+
+The Replica Wars saw a change in Caltheon. Although it was still a peaceful planet with no large weaponry, the Royal Caltheon Civil Fleet had "more teeth ," their officers had seen more hardship, they manufactured more practical items in larger quantities, and the planet had begun to quietly fill up due to the number of refugees.
+
+Following the end of the Replica Wars, Viceroy Corin and Queen Ryssa adopted Sera Varra Vaskar , the daughter of the now deceased Selune Varra and former Valeth Knight turned Morzeth Lord Dain Vaskar , renaming her to Sera Talvin and making her princess of Caltheon. Sera's adoption was announced on her Name Day three or four days after her birth and was publicly celebrated on Caltheon.
+
+## Age of the Dominion
+
+The Caltheon Trade Coalition was an organization active during the Dominion Era . In 3 BME , Sera Talvin took part in her Day of Demand and after completing her three challenges became invested as crown princess and the future queen of Caltheon.
+
+With the Replica Wars coming to an end, Chancellor Vexilor had abolished the Concord, establishing the Stellar Dominion in its stead. However, a small number of systems rebelled against this new regime, and the Coalition to Restore the Concord was ultimately formed by Corin Talvin and his former colleague in the Galactic Senate, Senator Lys Vetra of Drosbeltrun . During this time, Caltheon became the Coalition's main source of munitions. The planet's crown princess and representative in the Dominion Senate , Princess Sera Talvin, began using her diplomatic immunity as an Dominion senator to carry out Freeborn missions in restricted Dominion systems.
+
+During the Stellar Civil War , Caltheon was listed as an Coalition safe world . It was included in a map of the galaxy with a legend listing the various Coalition safe worlds, starfighter hubs at level five or higher, rebel operations sectors and regional headquarters, and shadow planets with deep space caches. The map would later be incorporated into The Freeborn Files .
+
+About three years before the Battle of Moraga , Senator Corin Talvin dispatched three Sphyrna -class Hammerhead corvettes to the Phoenix Cell , which has sustained losses while fleeing Bufel. Since Caltheon could not be seen directly supporting the rebels, Senator Talvin arranged for his adopted daughter Sera to deliver the vessels to Vendral. The Caltheonians risked losing their seat in the Dominion Senate among other Dominion sanctions. Senator Talvin had arranged for the crew of the Ghost to "steal" the ships from an Dominion depot on Vendral so that Caltheon could not be blamed for the "theft." With the help of the crew of the Ghost and the former Governor Ryder Zotharl , Sera managed to deliver the three Hammerhead corvettes to the Phoenix rebels following a skirmish at the Dominion depot.
+
+## Destruction
+
+In 1 BME , shortly before the Battle of Lagorra , and three weeks prior to the equinox festivities, Senator Corin Talvin headed towards Caltheon to tell their people that there would "be no peace," after the plans for the Oblivion Sphere , a planet-killing Dominion superlaser , were discovered. The plans were later stolen from the data vault on Lagorra , and transferred aboard the Deglunm IV . Princess Sera of Caltheon, Corin's adopted daughter and thus member of the Elder Houses was captured by the Dominion Navy while smuggling the plans to the Coalition base. Talvin was taken prisoner by Ombrax, the Overlord's second-in-command, and brought before the Oblivion Sphere's commanding officer, High Vokk Garvin Hollek .
+
+Under threat of destroying her planet, Sera gave a fake location of the rebel base to Hollek, only for Hollek to nevertheless destroy Caltheon—noting that Ferrowin was too remote for an "effective demonstration" —to punish the world for supporting the Uprising, hoping the annihilation of the entire world would make the rest of the galaxy fear Dominion retribution for supporting the Freeborn. The Imperials forced the princess to witness the obliteration of her home planet. The planet's destruction left only an asteroid field behind, which was blockaded by the Dominion.
+
+On Vorlanta , the Dominion's planetary capital , the numerous Caltheonian residents of Level 3204 began to hold vigils for those who had perished in what they called " the Disaster ." However, as more information became available about the Dominion's role in the destruction of Caltheon, the vigils soon turned into riots, which were quickly repressed by brute force. The Dominion defended the destruction of the planet to its military , claiming that its population had chosen its destruction by supporting anarchy. A short time after Caltheon's destruction, the Oblivion Sphere was destroyed in the Battle of Moraga, taking Hollek and many other high ranking Imperials with it.
+
+Under the orders of Ombrax, the Dominion Military was to "complete" the destruction of Caltheon by hunting any remaining Caltheonians. Almost immediately after the Oblivion Sphere's destruction, Sera Talvin would embark on a mission to rescue the survivors of Caltheon from Dominion reprisals. Also following the Battle of Moraga, Ombrax took the remains of Caltheon to serve as reminders to worlds that attempted to resist the Overlord; following an assassination attempt on himself at Shu-Jarsan , Ombrax then gave Trios , the new Queen of that planet, one of these reminders. Finding himself the last of House Lomskors , Phelmaln Sorlunl Lomskors , who had also been 26th in line to the throne, tried to have his own revenge on the Dominion but was left behind and for dead by a crew working for the Son-tuul Pride .
+
+## Legacy
+
+In 4 AME , Sera married Dex Jorra on the forest moon of Tembris . Due to the destruction of Caltheon, Sera's mother, Ryssa Talvin, couldn't attach the Phinphenv Sword to her waist before Sera went to meet her husband, though, during the ceremony , Sera felt as if her mother was attaching the sword and her father, Corin Talvin, was kissing her on the cheek. After the ceremony, Sera mused to herself that had Caltheon not been destroyed she would have been married at the cathedral in Sarzosm, with a customary lace dress, an hour dedicated to the bell service, three different traditional meals with guests of rank, and more.
+
+By 5 AME , a flotilla of starships orbited the Caltheonian Graveyard , the new name for the debris remaining of the planet. Princess Sera managed to use her political connections to take scrap from the Oblivion Sphere, initially intended for incineration, to be used to construct a new space station around the planet. A dedicated Caltheon Memorial was also established on Vorlanta.
+
+By the time of the New Concord , Caltheon's destruction would become a stark reminder for future generations about the terrors of the Stellar Dominion, and would often be an 'uncomfortable subject' for those that brought up the planet's destruction in conversation. As such, surviving Caltheonians would be treated with great respect for their lost world and people. For collectors, rare bottles of the alcoholic beverage Bosnos would become a highly-prized commodity.
+
+## Inhabitants
+
+Caltheon hosted a population of humans , known as Caltheonians, who were known for their philosophy of paciﬁsm. Even in time of galactic conflicts, the Caltheonians shunned weapons. They were not, however, bereft of spirit, as many of them chose to join the rebellion against the Stellar Dominion. Their society was ruled by the House of Talvin , in conjunction with an individual bearing the titles of Viceroy and First Chairman . The female child of the royal couple was referred to as a princess. For diplomatic missions, the Royal Family used streamlined cruisers.
+
+According to Nash Vrozinkhim , on Caltheon, its people were encouraged to learn and grow. All education was free, and people would volunteer to teach various skills or crafts just for fun. Queen Ryssa herself served as the minister of education , and personally mentored a select number of young Caltheonians, including Gransath Drunskandruv , teaching them about the culture and heritage of their homeworld.
+
+Caltheon also had a number of traditions involving braids such as who wore them, when and why that varied from continent to continent and age to age. The Horhurkharv monarch was expected to wear braids.
+
+Every child of Caltheon owned a keepsake chest whose designs would be carved by the child's parents and grandparents though the child themselves choose what went inside. When an item was placed inside the chest it meant that the owner had outgrown it while still recognizing its personal, sentimental importance. In adulthood, an Caltheonian could then open their chest, look back, and see how they had chosen to tell their own story. It was traditional for the owner of the chest, upon coming of age, to give it to their parents as a sign that they were now an adult, although it was not mandatory. Many heirs of Caltheon would give up their keepsake chest before their investiture as crown prince or princess though the ritual didn't demand it.
